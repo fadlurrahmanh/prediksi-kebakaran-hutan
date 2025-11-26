@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hasil Prediksi</title>
+  </head>
+  <body>
+    <h2>Hasil Prediksi</h2>
+
+    {% if prediction == "🔥 Terjadi Kebakaran" %}
+    <div style="color: red; font-size: 22px; font-weight: bold">{{ prediction }}</div>
+    {% else %}
+    <div style="color: green; font-size: 22px; font-weight: bold">{{ prediction }}</div>
+    {% endif %}
+
+    <br />
+    <a href="/">Kembali ke Dashboard</a>
+  </body>
+</html>
